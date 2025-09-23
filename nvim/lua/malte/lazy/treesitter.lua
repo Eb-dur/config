@@ -6,7 +6,7 @@ return {
  
     configs.setup({
       ensure_installed = {
-        "c", "cpp", "lua", "vim", "vimdoc", "javascript", "html", "python", "typescript", "odin"
+        "c", "cpp", "lua", "vim", "vimdoc", "javascript", "html", "python", "typescript", "odin", "svelte", "css"
       },
       sync_install = false,
       highlight = { enable = true },
